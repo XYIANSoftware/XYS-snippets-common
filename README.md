@@ -1,69 +1,70 @@
 <p align="center">
-  <a href=https://www.yamahamotorsports.com>
+  <a href=https://xyian.com>
     <img src='https://github.com/XYIANSoftware/images/blob/main/XYIAN_BANNER.png?raw=true' alt='XYIAN Software Banner'/>
   </a>
 </p>
 
-[![All Contributors](https://img.shields.io/badge/all_contributors-1-blue.svg?style=flat-square)](https://marketplace.visualstudio.com/items?itemName=YAMAHA.yds-snippets#:~:text=Motor%20Corperation%20USA-,Contributors,-%E2%9C%A8)
-![Snippet Count](https://img.shields.io/badge/Custom_Snippets-42-orange.svg?style=flat-square)
+![Snippet Count](https://img.shields.io/badge/Snippets-27-orange.svg?style=flat-square) [![Marketplace](https://img.shields.io/badge/Marketplace-XYIAN.snippets--xys-blue.svg?style=flat-square)](https://marketplace.visualstudio.com/items?itemName=XYIAN.snippets-xys)
 
 # XYS Snippet Library
 
-Contains useful snippets for typescript development. Created for XYS Development Team but can be useful to others using similar stacks.
+TypeScript React snippets from XYIAN Software, published to the VS Code Marketplace as [`XYIAN.snippets-xys`](https://marketplace.visualstudio.com/items?itemName=XYIAN.snippets-xys). The snippets are scoped to `.tsx` files (`typescriptreact`).
 
-![Example using xyf](https://media.giphy.com/media/iMz4SYVtEghHP7VGDj/giphy.gif)
+## Usage
 
-## Getting Started
+- Type any prefix from the table below in a `.tsx` file and pick the snippet from IntelliSense (try `y`, `yx`, `yxa`, `yxf`, `yxg`).
+- Many snippets assume a specific stack (PrimeReact, react-hook-form `useForm` controllers and a custom grid component), so some will not work unless your project uses the same dependencies.
 
-- currently updating snippet grid and is planned for release 1.0.0
-- all snippets can be viewed through intellisense by typing xy in any .tsx file(also some snippets for ts, jsx and js files). ( TSX FILES PRIMARILY )
-- snippets updated are planned weekly, please enable auto updates
+## Snippets
 
-| Snippet | Description                           |
-| ------- | ------------------------------------- |
-| x       | common & react snippets               |
-| xy      | basic snippets (button, useEffect...) |
-| xyx     | component starter                     |
-| xya     | api library                           |
-| xyf     | form library                          |
-| xyg     | grid library                          |
+| Prefix | Snippet |
+| ------ | ------- |
+| `y_state` | Use state snippet |
+| `y_effect`, `useEffect`, `effect`, `y_useEffect` | Use effect snippet |
+| `y_DestructureObject` | Object destructure |
+| `yxx_functionalComponent`, `tsrafce` | Functional component general snippet |
+| `yx_Button` | Button General - for all buttons |
+| `yxx_ScreenTemplate` | Screen Template |
+| `yxa_requestFunction` | Api handleRequest resource call |
+| `yxa_apiComponentStarter` | Api Component snippet - basic starter template |
+| `yxa_axiosHelpers` | Api call snippet |
+| `yxf_DropDownController` | Dropdown input( hook form ) |
+| `yxf_CalendarController` | Calendar/date input( hook form ) |
+| `yxf_CheckboxController` | Checkbox input( hook form ) |
+| `yxf_EmailController` | Email input ( hook form ) |
+| `yxf_InputTextController` | Input text form input element ( hook form ) |
+| `yxf_RadioButtonController` | Radio input ( hook form ) |
+| `yxf_PhoneNumberInputController` | Phone number input ( hook form ) |
+| `yxf_useForm` | UseForm init |
+| `yxf_ListBox` | ListBox Controller ( hook form only ) |
+| `yxg_MultiSelectController` | Multiselect Controller (hook form input) |
+| `yxg_GridComponent` | Basic grid component (not the grid-only or grid-screen variants) |
+| `yxg_GridReadOnly` | Grid Read Only |
+| `yxg_GridBasic` | Grid Basic |
+| `yxg_columnsArray` | Grid Column Definition const |
+| `yxh_CopyToClipboard` | CopyToClipboard hook |
+| `yxg_column_` | Grid Column |
+| `y_isLoading` | Loading Use State |
+| `yxg_Column-SingleObject` | Grid Column (single column object snippet) |
 
-## For more information
+Prefix families: `y_` common and React, `yx_` basic, `yxx_` component starters, `yxa_` API helpers, `yxf_` form controllers, `yxg_` grids and columns, `yxh_` hooks.
 
-- [Repository](https://github.com/XYIANSoftware/xys-snippets)
+## Repository
 
-**Happy Holidays Everyone!**
+- [XYIANSoftware/XYS-snippets-common](https://github.com/XYIANSoftware/XYS-snippets-common)
 
-### UPDATES
+## License
 
-- This is currently a shell, new gifs, snippets, and extension page comming soon.
-- snippet testing in progress, release planned for 1//1/25
-
-### NOTE TO THE PUBLIC
-
-- while this library is public, the components these snippets correspond to are not which means some of these will not work for public users unless adopting our main dependencies such as prime react
-
-#### Privacy
-
-All images and branding belong to [XYIAN Software](https://xyian.com)
+See [LICENSE.MD](LICENSE.MD).
 
 ## Contributors
 
-<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
-<!-- prettier-ignore-start -->
-<!-- markdownlint-disable -->
-<table>
-  <tr>
-    <td align="center"><a href=https://www.linkedin.com/in/kxdilbeck/><img src=https://github.com/XYIANSoftware/images/blob/main/kxd_logos/KXD-Logo2.png?raw=true width="100px;" alt="Kyle Dilbeck Logo"/><br /><sub><b>Kyle Dilbeck</b></sub></a><br /><a href=https://github.com/XYIAN/yamaha-extensionPack/issues title="Developer"></a></td>
-   
-    
-</table>
-<!-- markdownlint-enable -->
-<!-- prettier-ignore-end -->
-<!-- ALL-CONTRIBUTORS-LIST:END -->
+<a href=https://github.com/XYIAN><img src=https://github.com/XYIAN.png?size=100 width="100px;" alt="Kyle Dilbeck"/><br /><sub><b>Kyle Dilbeck</b></sub></a>
 
 ## Thank you!
 
-<a href=https://www.xyian.com/>
+<a href=https://xyian.com/>
  <img src='https://github.com/XYIANSoftware/images/blob/main/XYIAN_BANNER.png?raw=true' alt='XYIAN Software Banner'/>
 </a>
+
+All images and branding belong to [XYIAN Software](https://xyian.com).
